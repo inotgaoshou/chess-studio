@@ -6,8 +6,8 @@
   <title>棋析 · 中国象棋打谱、分析与训练</title>
   <meta name="description" content="体验中炮对屏风马的开局，了解棋析的分支打谱、引擎复盘与残局训练，获取棋析官方公开版本。">
   <link rel="icon" href="assets/qixi.png">
-  <link rel="stylesheet" href="home.css">
-  <script defer src="opening.js"></script>
+  <link rel="stylesheet" href="home.css?v=2">
+  <script defer src="opening.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -28,7 +28,46 @@
           </div>
         </div>
         <figure class="sample" id="opening" tabindex="-1" aria-labelledby="demo-title">
-          <img class="board" src="assets/opening-1.webp" width="672" height="744" alt="中炮对屏风马开局示例，红方炮二平五后的局面">
+          <div class="sample-board">
+            <img class="board" src="assets/opening-1.webp?v=2" width="672" height="744" alt="中炮对屏风马开局示例，红方炮二平五后的局面">
+            <svg class="opening-markers" viewBox="0 0 1120 1240" aria-hidden="true">
+              <defs>
+                <radialGradient id="opening-glow">
+                  <stop offset=".72" stop-color="white" stop-opacity="0"/>
+                  <stop offset=".82" stop-color="white" stop-opacity=".6"/>
+                  <stop offset=".92" stop-color="white" stop-opacity=".23"/>
+                  <stop offset="1" stop-color="white" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="opening-trail" gradientUnits="userSpaceOnUse" x1="-52" y1="0" x2="0" y2="-52">
+                  <stop stop-color="white" stop-opacity="0"/>
+                  <stop offset=".55" stop-color="white" stop-opacity=".35"/>
+                  <stop offset="1" stop-color="white"/>
+                </linearGradient>
+                <radialGradient id="opening-spark">
+                  <stop stop-color="white"/>
+                  <stop offset=".2" stop-color="white" stop-opacity=".95"/>
+                  <stop offset="1" stop-color="white" stop-opacity="0"/>
+                </radialGradient>
+                <g id="opening-highlight">
+                  <path d="M-52 0A52 52 0 0 1 0-52C-24-46-43-24-52 0Z" fill="url(#opening-trail)"/>
+                  <circle cx="0" cy="-52" r="11" fill="url(#opening-spark)"/>
+                  <path d="M-7-52-1-53 0-60 1-53 7-52 1-51 0-44-1-51Z" fill="white"/>
+                </g>
+              </defs>
+              <g id="opening-origin" transform="translate(906 909)">
+                <circle r="19" fill="none" stroke="#2788f5" stroke-width="6"/>
+                <circle r="7.6" fill="white"/>
+              </g>
+              <g id="opening-target" transform="translate(559 909)">
+                <circle r="64" fill="url(#opening-glow)"/>
+                <circle r="51" fill="none" stroke="white" stroke-opacity=".45" stroke-width="1.2"/>
+                <g class="opening-orbit">
+                  <use href="#opening-highlight" transform="rotate(-45)"/>
+                  <use href="#opening-highlight" transform="rotate(135)"/>
+                </g>
+              </g>
+            </svg>
+          </div>
           <figcaption>
             <div class="demo-heading">
               <div><span class="demo-label" id="demo-title">开局演示 · 中炮对屏风马</span><strong id="position" aria-live="polite" aria-atomic="true">第 1 着 · 红方炮二平五</strong></div>
